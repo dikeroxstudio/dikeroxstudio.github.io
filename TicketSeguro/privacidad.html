@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidad - TicketSeguro</title>
+    <title>Dikerox Studio - Aplicaciones</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -12,51 +12,81 @@
             max-width: 800px;
             margin: 0 auto;
             padding: 40px 20px;
+            background-color: #ffffff;
         }
-        h1 { border-bottom: 1px solid #d0d7de; padding-bottom: 10px; }
-        h2 { margin-top: 28px; font-size: 1.25em; }
-        a { color: #0969da; text-decoration: none; }
+        header {
+            border-bottom: 1px solid #d0d7de;
+            padding-bottom: 24px;
+            margin-bottom: 30px;
+        }
+        h1 { margin: 0 0 8px 0; }
+        .subtitle { color: #57606a; font-size: 1.15em; margin: 0; }
+        h2 { margin-top: 32px; color: #0969da; }
+        .app-card {
+            border: 1px solid #d0d7de;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: #f6f8fa;
+        }
+        .app-card h3 { margin: 0 0 8px 0; }
+        .badge {
+            display: inline-block;
+            background-color: #dafbe1;
+            color: #116329;
+            font-size: 0.8em;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+        }
+        .links {
+            margin-top: 14px;
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        a { color: #0969da; text-decoration: none; font-weight: 500; }
         a:hover { text-decoration: underline; }
-        .back { display: inline-block; margin-bottom: 20px; font-size: 0.95em; }
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #d0d7de;
+            font-size: 0.9em;
+            color: #57606a;
+        }
     </style>
 </head>
 <body>
 
-    <a href="../index.html" class="back">← Volver al inicio</a>
+    <header>
+        <h1>Dikerox Studio</h1>
+        <p class="subtitle">Aplicaciones de utilidades 100% offline y respetuosas con tu privacidad.</p>
+    </header>
 
-    <h1>Política de Privacidad</h1>
-    <p><strong>Aplicación:</strong> TicketSeguro<br>
-    <strong>Última actualización:</strong> 28 de diciembre de 2026</p>
+    <section>
+        <h2>Mis Aplicaciones</h2>
 
-    <h2>1. Responsable del tratamiento</h2>
-    <p>En cumplimiento del Reglamento General de Protección de Datos (RGPD), se informa que el desarrollador y responsable de esta aplicación es:</p>
-    <ul>
-        <li><strong>Titular:</strong> Dikerox Studio</li>
-        <li><strong>Correo electrónico de contacto:</strong> <a href="mailto:tu@correo.com">dikeroxstudio@gmail.com</a></li>
-    </ul>
+        <div class="app-card">
+            <span class="badge">100% Offline • Versión Premium disponible</span>
+            <h3>TicketSeguro</h3>
+            <p>Guarda, organiza y gestiona tus tickets y recibos directamente en tu dispositivo, sin conexión y con total privacidad.</p>
+            <div class="links">
+                <a href="TicketSeguro/privacidad.html">Política de Privacidad</a>
+            </div>
+        </div>
 
-    <h2>2. Funcionamiento 100% Offline y no recopilación de datos</h2>
-    <p><strong>TicketSeguro</strong> ha sido diseñada bajo el principio de privacidad por defecto. La aplicación funciona de manera completamente local (offline) en tu dispositivo:</p>
-    <ul>
-        <li>No recopilamos, transmitimos ni almacenamos en servidores externos ningún dato personal, archivo o información introducida en la aplicación.</li>
-        <li>Toda la información generada o guardada por el usuario permanece exclusivamente en el almacenamiento local de su dispositivo.</li>
-        <li>No utilizamos herramientas de rastreo, publicidad ni analíticas de terceros.</li>
-    </ul>
+    </section>
 
-    <h2>3. Compras integradas (Google Play Billing)</h2>
-    <p>La aplicación ofrece la opción de desbloquear funciones Premium mediante una compra integrada procesada exclusivamente a través de <strong>Google Play Billing</strong> (Google Ireland Limited / Google LLC).</p>
-    <ul>
-        <li>El desarrollador no tiene acceso ni almacena datos bancarios, tarjetas de crédito ni información de facturación del usuario.</li>
-        <li>La aplicación únicamente recibe de Google Play una confirmación técnica anónima (token de compra) para verificar si la versión Premium ha sido adquirida y habilitar las funciones correspondientes en el dispositivo.</li>
-        <li>Para más información sobre cómo Google gestiona los pagos y datos asociados, consulta la <a href="https://google.com" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</li>
-    </ul>
+    <section>
+        <h2>Contacto y Soporte</h2>
+        <p>Para cualquier consulta sobre mis aplicaciones: <a href="mailto:dikeroxstudio@gmail.com">dikeroxstudio@gmail.com</a></p>
+    </section>
 
-    <h2>4. Contacto y derechos del usuario</h2>
-    <p>Si nos escribes directamente por correo electrónico para solicitar soporte técnico, utilizaremos tu dirección únicamente para responder a tu consulta y no la cederemos a terceros.</p>
-    <p>Puedes ejercer tus derechos de acceso, rectificación o supresión respecto a dichas comunicaciones enviando un correo a <strong><a href="mailto:tu@correo.com">dikeroxstudio@gmail.com</a></strong>.</p>
-
-    <h2>5. Cambios en esta política</h2>
-    <p>Nos reservamos el derecho a actualizar esta Política de Privacidad para adaptarla a futuras mejoras de la aplicación o cambios normativos. Cualquier modificación se publicará en esta misma dirección web.</p>
+    <footer>
+        <span>© 2026 Dikerox Studio</span>
+    </footer>
 
 </body>
 </html>
+
