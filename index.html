@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TicketSeguro - Utilidades Offline</title>
+    <title>Dikerox Studio - Aplicaciones</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -19,38 +19,34 @@
             padding-bottom: 24px;
             margin-bottom: 30px;
         }
-        .badge {
-            display: inline-block;
-            background-color: #dafbe1;
-            color: #116329;
-            font-size: 0.85em;
-            font-weight: 600;
-            padding: 4px 10px;
-            border-radius: 20px;
-            margin-bottom: 10px;
-        }
         h1 { margin: 0 0 8px 0; }
         .subtitle { color: #57606a; font-size: 1.15em; margin: 0; }
         h2 { margin-top: 32px; color: #0969da; }
-        .card {
+        .app-card {
             border: 1px solid #d0d7de;
             border-radius: 8px;
             padding: 20px;
             margin-bottom: 20px;
             background-color: #f6f8fa;
         }
-        .card h3 { margin-top: 0; }
-        .btn {
+        .app-card h3 { margin: 0 0 8px 0; }
+        .badge {
             display: inline-block;
-            background-color: #0969da;
-            color: #ffffff;
-            padding: 10px 18px;
-            border-radius: 6px;
+            background-color: #dafbe1;
+            color: #116329;
+            font-size: 0.8em;
             font-weight: 600;
-            margin-top: 10px;
+            padding: 3px 8px;
+            border-radius: 12px;
+            margin-bottom: 10px;
         }
-        .btn:hover { background-color: #0860ca; text-decoration: none; }
-        a { color: #0969da; text-decoration: none; }
+        .links {
+            margin-top: 14px;
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        a { color: #0969da; text-decoration: none; font-weight: 500; }
         a:hover { text-decoration: underline; }
         footer {
             margin-top: 50px;
@@ -58,43 +54,49 @@
             border-top: 1px solid #d0d7de;
             font-size: 0.9em;
             color: #57606a;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 10px;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <span class="badge">100% Offline • Sin anuncios • Privacidad total</span>
-        <h1>TicketSeguro</h1>
-        <p class="subtitle">Herramientas prácticas en tu bolsillo, sin necesidad de conexión a internet.</p>
+        <h1>Dikerox Studio</h1>
+        <p class="subtitle">Aplicaciones de utilidades 100% offline y respetuosas con tu privacidad.</p>
     </header>
 
     <section>
-        <h2>Características principales</h2>
-        <div class="card">
-            <h3>Funciona sin conexión (100% Offline)</h3>
-            <p>Todos los cálculos, registros y datos se procesan y guardan exclusivamente en tu dispositivo. No requiere crear cuenta ni conexión a internet.</p>
-            
-            <h3>Versión Premium (Pago único)</h3>
-            <p>Desbloquea todas las herramientas avanzadas de forma permanente mediante un pago seguro gestionado por Google Play.</p>
-            
-            <a href="https://google.com" target="_blank" class="btn">Descargar en Google Play</a>
+        <h2>Mis Aplicaciones</h2>
+
+        <!-- APP 1 -->
+        <div class="app-card">
+            <span class="badge">100% Offline • Versión Premium disponible</span>
+            <h3>TicketSeguro</h3>
+            <p>TicketSeguro es la app para guardar tus tickets y facturas con una foto, saber cuándo te caduca cada garantía o seguro sin depender de internet y recibir un aviso antes de que se te pase el plazo.</p>
+            <div class="links">
+                <a href="https://google.com" target="_blank">Ver en Google Play →</a>
+                <a href="mi-primera-app/privacidad.html">Política de Privacidad</a>
+            </div>
         </div>
+
+        <!-- APP 2 (Copia este bloque cada vez que saques una app nueva) -->
+        <div class="app-card">
+            <span class="badge">100% Offline • Próximamente</span>
+            <h3>Nombre de tu App 2</h3>
+            <p>Breve descripción de tu segunda aplicación.</p>
+            <div class="links">
+                <a href="mi-segunda-app/privacidad.html">Política de Privacidad</a>
+            </div>
+        </div>
+
     </section>
 
     <section>
-        <h2>Sobre el desarrollador</h2>
-        <p>Desarrollada por <strong>Dikerox Studio</strong>. Creamos aplicaciones ligeras, rápidas y respetuosas con tu privacidad.</p>
-        <p>Soporte y consultas: <a href="mailto:tu@correo.com">dikeroxstudio@gmail.com</a></p>
+        <h2>Contacto y Soporte</h2>
+        <p>Para cualquier consulta sobre mis aplicaciones: <a href="mailto:tu@correo.com">tu@correo.com</a></p>
     </section>
 
     <footer>
-        <span>© 2026 Dikerox Studio</span>
-        <a href="privacidad.html">Política de Privacidad</a>
+        <span>© 2026 Tu Nombre o Estudio</span>
     </footer>
 
 </body>
